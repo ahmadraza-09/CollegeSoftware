@@ -34,10 +34,8 @@ const Sidebar = ({ currentPage, onPageChange, isOpen }) => {
         { id: "exams", label: "Exams & Results", icon: FileText },
         { id: "fees", label: "Fee Management", icon: DollarSign },
         { id: "library", label: "Library", icon: Book },
-        { id: "assets", label: "Assets", icon: Briefcase },
         { id: "leave", label: "Leave Management", icon: ClipboardList },
         { id: "reports", label: "Reports", icon: BarChart3 },
-        { id: "settings", label: "Settings", icon: Settings },
       ],
       faculty: [
         { id: "timetable", label: "My Schedule", icon: Calendar },
@@ -95,7 +93,7 @@ const Sidebar = ({ currentPage, onPageChange, isOpen }) => {
                       w-full flex items-center space-x-3 px-4 py-3 text-left rounded-lg transition-colors
                       ${
                         isActive
-                          ? "bg-blue-50 text-blue-600 border-r-2 border-blue-600"
+                          ? "bg-blue-50 text-blue-600"
                           : "text-gray-700 hover:bg-gray-50"
                       }
                     `}

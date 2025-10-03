@@ -11,6 +11,9 @@ import TimetablePage from "./components/Pages/TimetablePage";
 import ProfilePage from "./components/Pages/ProfilePage";
 import ExamsPage from "./components/Pages/ExamsPage";
 import FeesPage from "./components/Pages/FeesPage";
+import LeaveManagementPage from "./components/Pages/LeaveManagementPage";
+import UserManagementPage from "./components/Pages/UserManagementPage";
+import CoursesPage from "./components/Pages/CoursesPage";
 
 // Optional pages (import if they exist)
 // import LibraryPage from "./components/Pages/LibraryPage";
@@ -63,6 +66,12 @@ function AppContent() {
         return <ExamsPage />;
       case "fees":
         return <FeesPage />;
+      case "leave":
+        return <LeaveManagementPage />;
+      case "users":
+        return <UserManagementPage />;
+      case "courses":
+        return <CoursesPage />;
       // Only render pages that are imported
       default:
         return renderDashboard();

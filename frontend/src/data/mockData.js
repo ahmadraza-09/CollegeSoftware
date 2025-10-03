@@ -111,6 +111,42 @@ export const mockTimetable = [
   },
 ];
 
+// Add this somewhere above mockTimetable or near mockAttendance
+
+export const mockStudents = [
+  {
+    id: "3",
+    name: "Alice Johnson",
+    rollNumber: "BCS23-001",
+    email: "alice.johnson@example.com",
+    batchId: "batch1",
+    courseId: "course1",
+    subjects: ["subject1", "subject2"],
+    status: "active",
+  },
+  {
+    id: "4",
+    name: "Bob Smith",
+    rollNumber: "BCS23-002",
+    email: "bob.smith@example.com",
+    batchId: "batch1",
+    courseId: "course1",
+    subjects: ["subject1", "subject2"],
+    status: "active",
+  },
+  {
+    id: "5",
+    name: "Charlie Davis",
+    rollNumber: "MBA24-001",
+    email: "charlie.davis@example.com",
+    batchId: "batch2",
+    courseId: "course2",
+    subjects: ["subject3"],
+    status: "active",
+  },
+];
+
+
 export const mockAttendance = [
   {
     id: "att1",
@@ -363,3 +399,4 @@ export const mockReports = [
     },
   },
 ];
+
